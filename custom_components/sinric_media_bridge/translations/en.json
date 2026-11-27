@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sinric Media Bridge",
+        "description": "Enter Sinric Pro credentials and pick the media player. Receiver IP is optional but recommended as a power on/off fallback.",
+        "data": {
+          "app_key": "App Key",
+          "app_secret": "App Secret",
+          "device_id": "Device ID (TV device)",
+          "media_player": "Media player",
+          "receiver_ip": "Receiver IP (power fallback)",
+          "zone": "Zone (main, zone2...)"
+        }
+      }
+    },
+    "error": {
+      "bad_device_id": "Device ID should be 24 characters"
+    }
+  }
+}

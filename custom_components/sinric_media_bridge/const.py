@@ -1,0 +1,7 @@
+DOMAIN = "sinric_media_bridge"
+CONF_APP_KEY = "app_key"
+CONF_APP_SECRET = "app_secret"
+CONF_DEVICE_ID = "device_id"
+CONF_ENTITY = "media_player"
+CONF_IP = "receiver_ip"
+CONF_ZONE = "zone"
